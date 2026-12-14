@@ -1,15 +1,16 @@
 {
   "files": {
     "main.css": "/RickAndMorty_MultiSelect/static/css/main.54375bd4.css",
-    "main.js": "/RickAndMorty_MultiSelect/static/js/main.f0f86c4f.js",
+    "main.js": "/RickAndMorty_MultiSelect/static/js/main.34aeb94f.js",
     "static/js/453.ed3810f9.chunk.js": "/RickAndMorty_MultiSelect/static/js/453.ed3810f9.chunk.js",
+    "static/media/rm-logo.png": "/RickAndMorty_MultiSelect/static/media/rm-logo.7cbac04cb11222f15d4f.png",
     "index.html": "/RickAndMorty_MultiSelect/index.html",
     "main.54375bd4.css.map": "/RickAndMorty_MultiSelect/static/css/main.54375bd4.css.map",
-    "main.f0f86c4f.js.map": "/RickAndMorty_MultiSelect/static/js/main.f0f86c4f.js.map",
+    "main.34aeb94f.js.map": "/RickAndMorty_MultiSelect/static/js/main.34aeb94f.js.map",
     "453.ed3810f9.chunk.js.map": "/RickAndMorty_MultiSelect/static/js/453.ed3810f9.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.54375bd4.css",
-    "static/js/main.f0f86c4f.js"
+    "static/js/main.34aeb94f.js"
   ]
 }

@@ -85,11 +85,8 @@ export const buttonX: React.CSSProperties = {
 };
 
 export const ImageContainerStyle: React.CSSProperties = {
-  display: "flex",
-  justifyContent: "center",
-  alignItems: "center",
-  width: "30%",
+  display: "block",
+  width: "min(240px, 64vw)",
   height: "auto",
-  margin: "0 auto",
-  marginTop: "10px",
+  margin: "12px auto 4px",
 };

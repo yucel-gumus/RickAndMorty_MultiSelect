@@ -8,6 +8,7 @@ import fetchData from '../utils/fetchData';
 import handleKeyDown from '../utils/keyboardsEvents'
 import { RefObject } from 'react';
 import showAlert from '../utils/alertService';
+import rmLogo from '../assets/rm-logo.png';
 
 
 const MyComponent: React.FC = () => {
@@ -60,7 +61,7 @@ const MyComponent: React.FC = () => {
     return (
         <div style={{ position: 'relative' }}>
             <img
-                src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/489102/rm-logo.png"
+                src={rmLogo}
                 alt="Rick and Morty"
                 style={ImageContainerStyle}
             />
